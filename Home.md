@@ -7,8 +7,8 @@ The purpose of this project was to finish a Frogger like game.
 ## Courses
 
 This is based on two courses from Udacity:  
-[Intro to AJAX](https://www.udacity.com/course/viewer#!/c-ud110-nd)  
-[JavaScript Design Patters](https://www.udacity.com/course/viewer#!/c-ud989-nd)  
+[Object Oriented JavaScript](https://www.udacity.com/course/viewer#!/c-ud015-nd)  
+[HTML5 Canvas](https://www.udacity.com/course/viewer#!/c-ud292-nd)  
 
 ## Origins
 
