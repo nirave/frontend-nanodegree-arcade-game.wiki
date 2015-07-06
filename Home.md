@@ -1,6 +1,6 @@
 ## About
 
-This website optimization repository is the third project of the Udacity's Front-End Web Developer Nanodegree program.
+This is the third project of the Udacity's Front-End Web Developer Nanodegree program.
 
 The purpose of this project was to finish a Frogger like game.
 
